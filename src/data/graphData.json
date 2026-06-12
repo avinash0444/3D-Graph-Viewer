@@ -1,0 +1,243 @@
+{
+  "nodes": [
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "type": "core",
+      "description": "The ubiquitous programming language of the web, powering both client-side and server-side applications.",
+      "connections": 12,
+      "status": "active"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "type": "core",
+      "description": "A strongly-typed superset of JavaScript that compiles to plain JS, enhancing developer productivity and code reliability.",
+      "connections": 9,
+      "status": "active"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "type": "core",
+      "description": "A versatile, high-level programming language widely used in web development, data science, and automation.",
+      "connections": 6,
+      "status": "active"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "type": "core",
+      "description": "A systems programming language focused on safety, concurrency, and performance without a garbage collector.",
+      "connections": 4,
+      "status": "active"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "type": "core",
+      "description": "A statically typed, compiled language designed at Google for simplicity, efficiency, and reliable networked services.",
+      "connections": 4,
+      "status": "active"
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "type": "framework",
+      "description": "A declarative, component-based JavaScript library for building interactive user interfaces.",
+      "connections": 7,
+      "status": "active"
+    },
+    {
+      "id": "vue",
+      "name": "Vue",
+      "type": "framework",
+      "description": "A progressive JavaScript framework for building UIs, designed to be incrementally adoptable.",
+      "connections": 4,
+      "status": "active"
+    },
+    {
+      "id": "angular",
+      "name": "Angular",
+      "type": "framework",
+      "description": "A comprehensive TypeScript-based web application framework maintained by Google.",
+      "connections": 4,
+      "status": "active"
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "type": "framework",
+      "description": "A React-based full-stack framework offering server-side rendering, static generation, and API routes.",
+      "connections": 5,
+      "status": "active"
+    },
+    {
+      "id": "express",
+      "name": "Express",
+      "type": "framework",
+      "description": "A minimal and flexible Node.js web application framework providing robust features for web and mobile applications.",
+      "connections": 4,
+      "status": "active"
+    },
+    {
+      "id": "django",
+      "name": "Django",
+      "type": "framework",
+      "description": "A high-level Python web framework that encourages rapid development and clean, pragmatic design.",
+      "connections": 4,
+      "status": "active"
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI",
+      "type": "framework",
+      "description": "A modern, high-performance Python web framework for building APIs with automatic OpenAPI documentation.",
+      "connections": 4,
+      "status": "active"
+    },
+    {
+      "id": "vite",
+      "name": "Vite",
+      "type": "tool",
+      "description": "A next-generation frontend build tool offering instant server start and lightning-fast hot module replacement.",
+      "connections": 5,
+      "status": "active"
+    },
+    {
+      "id": "webpack",
+      "name": "Webpack",
+      "type": "tool",
+      "description": "A powerful static module bundler for JavaScript applications that processes and bundles assets.",
+      "connections": 3,
+      "status": "active"
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "type": "tool",
+      "description": "A containerization platform that packages applications and dependencies into portable, isolated containers.",
+      "connections": 5,
+      "status": "active"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "type": "tool",
+      "description": "A distributed version control system for tracking changes in source code during software development.",
+      "connections": 2,
+      "status": "active"
+    },
+    {
+      "id": "eslint",
+      "name": "ESLint",
+      "type": "tool",
+      "description": "A pluggable linting utility for JavaScript and TypeScript that identifies and fixes code quality issues.",
+      "connections": 3,
+      "status": "active"
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "type": "database",
+      "description": "A powerful, open-source object-relational database system with a strong reputation for reliability and feature robustness.",
+      "connections": 4,
+      "status": "active"
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "type": "database",
+      "description": "A document-oriented NoSQL database designed for scalability and developer agility with flexible schemas.",
+      "connections": 3,
+      "status": "active"
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "type": "database",
+      "description": "An in-memory data structure store used as a database, cache, and message broker for high-performance applications.",
+      "connections": 3,
+      "status": "active"
+    },
+    {
+      "id": "neo4j",
+      "name": "Neo4j",
+      "type": "database",
+      "description": "A native graph database platform built to leverage data relationships, powering connected data applications.",
+      "connections": 2,
+      "status": "active"
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "type": "service",
+      "description": "Amazon Web Services provides a comprehensive cloud computing platform with over 200 fully featured services.",
+      "connections": 5,
+      "status": "active"
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "type": "service",
+      "description": "A cloud platform optimized for frontend frameworks, providing seamless deployment and edge network delivery.",
+      "connections": 3,
+      "status": "active"
+    },
+    {
+      "id": "github-actions",
+      "name": "GitHub Actions",
+      "type": "service",
+      "description": "A CI/CD platform integrated into GitHub that automates build, test, and deployment workflows.",
+      "connections": 3,
+      "status": "active"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "type": "service",
+      "description": "A global network platform providing CDN, DDoS protection, and edge computing services for web applications.",
+      "connections": 2,
+      "status": "active"
+    }
+  ],
+  "links": [
+    { "source": "react", "target": "javascript", "value": 9, "relationship": "depends-on" },
+    { "source": "vue", "target": "javascript", "value": 9, "relationship": "depends-on" },
+    { "source": "angular", "target": "typescript", "value": 9, "relationship": "depends-on" },
+    { "source": "nextjs", "target": "react", "value": 10, "relationship": "extends" },
+    { "source": "express", "target": "javascript", "value": 8, "relationship": "depends-on" },
+    { "source": "django", "target": "python", "value": 9, "relationship": "depends-on" },
+    { "source": "fastapi", "target": "python", "value": 9, "relationship": "depends-on" },
+    { "source": "typescript", "target": "javascript", "value": 10, "relationship": "compiles-to" },
+    { "source": "vite", "target": "rust", "value": 7, "relationship": "built-with" },
+    { "source": "vite", "target": "javascript", "value": 8, "relationship": "integrates" },
+    { "source": "vite", "target": "react", "value": 7, "relationship": "integrates" },
+    { "source": "vite", "target": "vue", "value": 7, "relationship": "integrates" },
+    { "source": "webpack", "target": "javascript", "value": 8, "relationship": "depends-on" },
+    { "source": "eslint", "target": "javascript", "value": 6, "relationship": "integrates" },
+    { "source": "eslint", "target": "typescript", "value": 6, "relationship": "integrates" },
+    { "source": "react", "target": "typescript", "value": 7, "relationship": "integrates" },
+    { "source": "nextjs", "target": "typescript", "value": 7, "relationship": "integrates" },
+    { "source": "nextjs", "target": "vercel", "value": 9, "relationship": "deploys-to" },
+    { "source": "docker", "target": "aws", "value": 8, "relationship": "deploys-to" },
+    { "source": "docker", "target": "go", "value": 7, "relationship": "built-with" },
+    { "source": "django", "target": "postgresql", "value": 8, "relationship": "integrates" },
+    { "source": "fastapi", "target": "postgresql", "value": 7, "relationship": "integrates" },
+    { "source": "express", "target": "mongodb", "value": 7, "relationship": "integrates" },
+    { "source": "express", "target": "redis", "value": 5, "relationship": "integrates" },
+    { "source": "django", "target": "redis", "value": 5, "relationship": "integrates" },
+    { "source": "github-actions", "target": "docker", "value": 7, "relationship": "integrates" },
+    { "source": "github-actions", "target": "git", "value": 9, "relationship": "depends-on" },
+    { "source": "vercel", "target": "cloudflare", "value": 4, "relationship": "integrates" },
+    { "source": "aws", "target": "postgresql", "value": 6, "relationship": "integrates" },
+    { "source": "aws", "target": "mongodb", "value": 5, "relationship": "integrates" },
+    { "source": "aws", "target": "redis", "value": 5, "relationship": "integrates" },
+    { "source": "cloudflare", "target": "javascript", "value": 4, "relationship": "integrates" },
+    { "source": "neo4j", "target": "javascript", "value": 4, "relationship": "integrates" },
+    { "source": "neo4j", "target": "python", "value": 4, "relationship": "integrates" },
+    { "source": "webpack", "target": "react", "value": 6, "relationship": "integrates" },
+    { "source": "fastapi", "target": "docker", "value": 6, "relationship": "deploys-to" },
+    { "source": "vue", "target": "typescript", "value": 6, "relationship": "integrates" }
+  ]
+}
